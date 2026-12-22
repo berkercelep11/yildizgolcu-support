@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yıldız Gölcü - Destek</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #22a052 0%, #1a7a3f 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #1f2937;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+
+        .subtitle {
+            color: #6b7280;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+        }
+
+        .support-section {
+            background: #f3f4f6;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid #22a052;
+        }
+
+        .support-section h2 {
+            color: #22a052;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .support-section p {
+            color: #374151;
+            margin-bottom: 10px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: #22a052;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .email-link:hover {
+            background: #1a7a3f;
+        }
+
+        .faq {
+            background: #fef3c7;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid #f59e0b;
+            text-align: left;
+        }
+
+        .faq h3 {
+            color: #92400e;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .faq p {
+            color: #78350f;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+
+        .faq:last-child {
+            margin-bottom: 0;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #9ca3af;
+            font-size: 0.9em;
+        }
+
+        .responsive {
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+            }
+
+            .logo {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">⚽</div>
+
+        <h1>Yıldız Gölcü</h1>
+        <p class="subtitle">Futbol Oyunu - Destek & Yardım</p>
+
+        <div class="support-section">
+            <h2>📧 Bizimle İletişime Geçin</h2>
+            <p>Oyunla ilgili herhangi bir sorunu veya öneriniz varsa lütfen bize yazın.</p>
+            <p><strong>E-mail:</strong></p>
+            <a href="mailto:berkercelep@gmail.com" class="email-link">📨 E-mail Gönder</a>
+        </div>
+
+        <div class="faq">
+            <h3>❓ Sık Sorulan Sorular</h3>
+
+            <p><strong>Enerji nedir?</strong></p>
+            <p>Enerji sistemi oyunu dengeli tutar. Her maç oynadıktan sonra enerji tüketilir ve her 2 saatte 50 enerji yenilenir.</p>
+
+            <p><strong>Takımı nasıl kurabilirim?</strong></p>
+            <p>Ana menüden favori takımınızı seçin, oyuncu kartlarını toplayın ve formasyonunuzu ayarlayın.</p>
+
+            <p><strong>Oyuncu kartları nasıl kazanırım?</strong></p>
+            <p>Maçları kazanarak, günlük görevleri tamamlayarak ve ödül kutularını açarak oyuncu kartları kazanabilirsiniz.</p>
+
+            <p><strong>Reklam neden var?</strong></p>
+            <p>Yıldız Gölcü ücretsiz bir oyundur. Reklamlar oyunun gelişimini finanse etmesine yardımcı olur.</p>
+
+            <p><strong>İn-app satın alım zorunlu mu?</strong></p>
+            <p>Hayır, oyunu tamamen ücretsiz oynayabilirsiniz. İn-app satın alımlar ilerlemeyi hızlandırmak isteyenler içindir.</p>
+        </div>
+
+        <div class="faq">
+            <h3>🐛 Bir Hata Buldum</h3>
+            <p>Oyunda bir hata veya sorun bulduysanız, lütfen detaylı açıklamasıyla birlikte e-mail gönderin. Sorunu çözmek için çalışacağız.</p>
+        </div>
+
+        <footer>
+            <p><strong>Yıldız Gölcü v1.0</strong></p>
+            <p>© 2026 Berk Ercelep. Tüm hakları saklıdır.</p>
+            <p class="responsive">Bu sayfa iOS App Store'daki destek URL'si olarak kullanılmaktadır.</p>
+        </footer>
+    </div>
+</body>
+</html>
